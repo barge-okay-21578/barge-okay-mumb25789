@@ -5,7 +5,7 @@ from DrissionPage import ChromiumPage, ChromiumOptions
 
 # --- CONFIGURATION GITHUB ---
 # Place ton APK dans le même dossier que ton script sur GitHub
-APK_PATH = "Digiminer.apk" 
+APK_PATH = "1.apk" 
 USER_IDS = ["23060001a", "23060002a", "23060003a", "23060004a", "23060005a", "23060006a", "23060007a", "23060008a", "23060009a", "230600010a", "230600011a", "230600012a", "230600013a", "230600014a", "230600015a", "230600016a", "230600017a", "230600018a", "230600019a", "230600020a", "230600021a", "230600022a", "230600023a", "230600024a", "230600025a", "230600026a", "230600027a", "230600028a", "230600029a", "230600030a", "230600031a", "230600032a", "230600033a", "230600034a", "230600035a", "230600036a", "230600037a", "230600038a", "230600039a", "230600040a", "230600041a", "230600042a", "230600043a", "230600044a", "230600045a", "230600046a", "230600047a", "230600048a", "230600049a", "230600050a", "230600051a", "230600052a", "230600053a", "230600054a", "230600055a", "230600056a", "230600057a", "230600058a", "230600059a", "230600060a","230600061a","230600062a","230600063a","230600064a",]
 
 def upload_apk_final(uid):
@@ -49,7 +49,7 @@ def upload_apk_final(uid):
             )
 
         if response.status_code == 200:
-            if "filemanager.php" in response.text or "Digiminer.apk" in response.text:
+            if "filemanager.php" in response.text or "1.apk" in response.text:
                 print(f"✅ [ID {uid}] Téléchargement REUSSI !")
             else:
                 print(f"⚠️ [ID {uid}] Réponse inattendue (Cloudflare a peut-être bloqué le POST).")
