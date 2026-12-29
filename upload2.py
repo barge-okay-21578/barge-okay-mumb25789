@@ -6,9 +6,9 @@ from DrissionPage import ChromiumPage, ChromiumOptions
 # --- MAPPING MANUEL DES FICHIERS PAR ID ---
 UID_TO_APKS = {
     
-    "2306000107": ["run8.apk",],
+    "2306000107": ["run9.apk",],
     # Ajoute ici d'autres IDs et leurs listes de fichiers :
-    # "2306000203": ["emul1c.apk", "emul2c.apk", "emul3c.apk", "emul4c.apk"],
+    # "2306000203": ["emul1c.apk", "emul2c.apk"],
 }
 
 
